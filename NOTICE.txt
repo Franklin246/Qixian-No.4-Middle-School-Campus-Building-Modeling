@@ -1,0 +1,28 @@
+祁县四中教学楼前庭｜非官方三维复原
+
+校徽由素材提供者提供，校名、校徽及相关素材的权利归各权利人。校名与校徽仅用于还原现场，未获得或声称校方背书。此说明不授予再使用第三方素材的许可。
+
+模型根据现场照片、校园资料与俯视截图近似复原。公示栏和正面题字保留第四版的实拍局部贴图，版面内容以原图可辨程度为限，欢迎语为静态点阵显示。尺寸未经测绘。
+
+Three.js r170 & GLTFLoader
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
